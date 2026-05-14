@@ -1,0 +1,14 @@
+{
+  "name": "slideshow-pe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub Pages スライドショーガイド",
+  "scripts": {
+    "dev": "npx serve . -l 3000",
+    "build": "cd slides && npx reveal-md md --static docs",
+    "preview": "npx serve slides/docs -l 3000"
+  },
+  "devDependencies": {
+    "reveal-md": "^6.0.0"
+  }
+}

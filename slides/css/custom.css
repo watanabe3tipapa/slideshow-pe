@@ -1,0 +1,23 @@
+/* Custom styles for the slideshow */
+
+/* Example: Custom background for slides */
+.reveal .slides {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Custom title styling */
+.reveal h1 {
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/* Custom list styling */
+.reveal ul li {
+    color: #f0f0f0;
+}
+
+/* Custom code block styling */
+.reveal pre {
+    background: rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.2);
+}
